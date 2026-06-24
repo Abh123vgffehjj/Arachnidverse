@@ -1,0 +1,46 @@
+/* client/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0B132B;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.07) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism card used throughout the app */
+.glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 1rem;
+}
+
+/* Comic-panel style border used for hero/cards */
+.comic-panel {
+  border: 3px solid #003049;
+  box-shadow: 6px 6px 0px 0px #C1121F;
+}
+
+.comic-heading {
+  font-family: 'Bangers', cursive;
+  letter-spacing: 0.5px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #C1121F;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B132B;
+}
